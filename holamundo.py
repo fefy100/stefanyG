@@ -1,1 +1,8 @@
 print ("hola mundo")
+print ("mi nombre")
+print ("mi nombre")
+print ("mi nombre")
+print ("mi nombre")
+print ("mi nombre")
+print ("mi nombre")
+print ("mi nombre")
